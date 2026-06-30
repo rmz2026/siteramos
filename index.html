@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ramos Dev — Desenvolvimento Web e Roblox</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo-area" aria-label="Ramos Dev">
+        <span class="logo-glow">
+          <img src="https://i.postimg.cc/g0yg8gtR/Chat-GPT-Image-30-de-jun-de-2026-16-18-35.png" alt="Ramos Dev" class="logo-img" />
+        </span>
+        <span class="logo-text">Ramos<span class="logo-accent">Dev</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-inner">
+        <div class="hero-content reveal-group">
+          <span class="hero-badge reveal">Disponível para novos projetos</span>
+          <h1 class="reveal">
+            Seu projeto digital<br />
+            construído para <span class="typed-wrap"><span id="typed"></span></span>
+          </h1>
+          <p class="reveal">Sites, lojas virtuais, sistemas web e jogos na plataforma Roblox desenvolvidos com estratégia, precisão visual e foco absoluto em resultados reais para o seu negócio.</p>
+          <div class="hero-btns reveal">
+            <a href="#contato" class="btn-primary">Solicitar orçamento</a>
+            <a href="#servicos" class="btn-outline">Conhecer serviços</a>
+          </div>
+          <div class="hero-tags reveal">
+            <span class="tag">Roblox Studio</span>
+            <span class="tag">Sites profissionais</span>
+            <span class="tag">Lojas online</span>
+            <span class="tag">Sistemas personalizados</span>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap reveal image-reveal" id="heroTilt">
+          <div class="img-border-glow">
+            <img src="https://i.postimg.cc/x8QYgpns/Chat-GPT-Image-30-de-jun-de-2026-16-14-50.png" alt="Ambiente de desenvolvimento profissional" class="hero-img" />
+            <div class="img-badge-float">Desenvolvimento completo</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator" aria-hidden="true"><div class="scroll-dot"></div></div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container">
+        <div class="sobre-grid">
+          <div class="sobre-text-wrap reveal-group">
+            <span class="section-label reveal">Quem sou</span>
+            <h2 class="section-title reveal">Sobre <span class="accent">mim</span></h2>
+            <p class="sobre-text reveal">
+              Sou Luiz, desenvolvedor por convicção e por vocação. Cada projeto que passa pelas minhas mãos recebe atenção absoluta, do primeiro rascunho até a entrega final. Não construo apenas sites — construo presença digital real, com estratégia, identidade visual forte e arquitetura pensada para crescer junto com o seu negócio.
+            </p>
+            <p class="sobre-text reveal">
+              No universo do Roblox, domino scripts em Lua, sistemas completos, interfaces personalizadas e mecânicas de jogo que envolvem jogadores e criam experiências inesquecíveis. No desenvolvimento web, atuo desde landing pages de alta conversão até sistemas web robustos que automatizam processos inteiros e eliminam o retrabalho diário de empresas de todos os segmentos.
+            </p>
+            <p class="sobre-text reveal">
+              Cada cliente que chega à Ramos Dev recebe comunicação direta, prazos cumpridos, transparência em todas as etapas e um produto final que vai além do esperado. Minha missão não é entregar código — é entregar transformação digital com responsabilidade e excelência.
+            </p>
+            <div class="sobre-diferenciais reveal">
+              <div class="diferencial-item">
+                <div class="diferencial-num">01</div>
+                <div class="diferencial-texto">
+                  <strong>Prazo garantido</strong>
+                  <p>Cada projeto tem cronograma definido desde o início e é entregue dentro do combinado, sem surpresas.</p>
+                </div>
+              </div>
+              <div class="diferencial-item">
+                <div class="diferencial-num">02</div>
+                <div class="diferencial-texto">
+                  <strong>Comunicação direta</strong>
+                  <p>Atualizações frequentes, clareza nas etapas e resposta rápida durante todo o desenvolvimento.</p>
+                </div>
+              </div>
+              <div class="diferencial-item">
+                <div class="diferencial-num">03</div>
+                <div class="diferencial-texto">
+                  <strong>Resultado real</strong>
+                  <p>O foco não é apenas o visual — é performance, conversão e impacto mensurável para o seu negócio.</p>
+                </div>
+              </div>
+            </div>
+            <div class="skills-row reveal">
+              <span class="skill-pill">HTML e CSS</span>
+              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">Lua para Roblox</span>
+              <span class="skill-pill">Interface e experiência do usuário</span>
+              <span class="skill-pill">React</span>
+              <span class="skill-pill">Node.js</span>
+            </div>
+          </div>
+
+          <div class="sobre-img-wrap reveal image-reveal">
+            <div class="sobre-img-border">
+              <img src="https://i.postimg.cc/pXhbztfs/Chat-GPT-Image-30-de-jun-de-2026-16-30-36.png" alt="Desenvolvedor Ramos Dev" />
+              <div class="sobre-img-badge">Tecnologia com propósito</div>
+            </div>
+            <div class="sobre-stats-float">
+              <div class="sobre-stat">
+                <span class="sobre-stat-num">50+</span>
+                <span class="sobre-stat-label">Projetos entregues</span>
+              </div>
+              <div class="sobre-stat">
+                <span class="sobre-stat-num">3+</span>
+                <span class="sobre-stat-label">Anos de experiência</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="servicos" id="servicos">
+      <div class="container">
+        <div class="section-head reveal-group">
+          <span class="section-label reveal">O que faço</span>
+          <h2 class="section-title reveal">Serviços <span class="accent">especializados</span></h2>
+          <p class="section-description reveal">Soluções digitais criadas com planejamento, design profissional e desenvolvimento cuidadoso para marcas, empresas, lojas e projetos interativos.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-glow"></div>
+            <div class="card-icon-wrap"><span class="card-code-icon">&lt;/&gt;</span></div>
+            <h3>Sites profissionais</h3>
+            <p>Sites institucionais, portfólios e páginas empresariais com visual moderno, estrutura responsiva e comunicação clara para o seu público-alvo. Cada detalhe é pensado para transmitir credibilidade e autoridade desde o primeiro acesso.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="card card-featured reveal">
+            <span class="card-badge-top">Destaque</span>
+            <div class="card-glow"></div>
+            <div class="card-icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9h10l1 9H6l1-9Z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/></svg></div>
+            <h3>Lojas online</h3>
+            <p>Comércios digitais completos com catálogo de produtos, apresentação visual impactante, fluxo de pedidos otimizado e experiência de compra projetada para converter visitantes em clientes reais.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-glow"></div>
+            <div class="card-icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 13H5a3 3 0 0 1 0-6h14a3 3 0 0 1 0 6h-2"/><path d="M8 13l-1 4"/><path d="M16 13l1 4"/><path d="M9 17h6"/><path d="M8 10h.01"/><path d="M16 10h.01"/><path d="M18 9v2"/><path d="M17 10h2"/></svg></div>
+            <h3>Jogos no Roblox</h3>
+            <p>Scripts, sistemas, interfaces e mecânicas completas desenvolvidas em Lua para criar experiências envolventes dentro da plataforma Roblox. Desde jogos simples até sistemas complexos com economia, progressão e interatividade.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-glow"></div>
+            <div class="card-icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
+            <h3>Sistemas web</h3>
+            <p>Ferramentas personalizadas para gestão, atendimento, controle interno e automação de processos essenciais. Sistemas que eliminam o retrabalho, organizam operações e fortalecem a eficiência do seu negócio.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-glow"></div>
+            <div class="card-icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l12 8-5 1.5 3 6-2.5 1.2-3-6L6 18 5 3Z"/></svg></div>
+            <h3>Landing pages</h3>
+            <p>Páginas objetivas e persuasivas para campanhas, lançamentos e captação de clientes. Estrutura estratégica com hierarquia visual clara, chamadas para ação precisas e design focado em conversão máxima.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-glow"></div>
+            <div class="card-icon-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5l4 4"/><path d="M13 7l4 4-8 8H5v-4l8-8Z"/><path d="M16 4l4 4"/></svg></div>
+            <h3>Manutenção</h3>
+            <p>Ajustes, melhorias, atualizações e suporte técnico para sites, lojas e sistemas que já estão em funcionamento. Evolução contínua para manter sua presença digital atualizada, rápida e segura.</p>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projetos" id="projetos">
+      <div class="container">
+        <div class="section-head reveal-group">
+          <span class="section-label reveal">Portfólio</span>
+          <h2 class="section-title reveal">Projetos <span class="accent">em destaque</span></h2>
+          <p class="section-description reveal">Uma seleção do que foi construído com dedicação, técnica e propósito real.</p>
+        </div>
+
+        <div class="projetos-grid">
+          <article class="projeto-card reveal">
+            <div class="projeto-img-wrap image-reveal">
+              <img src="https://i.postimg.cc/x8QYgpns/Chat-GPT-Image-30-de-jun-de-2026-16-14-50.png" alt="Projeto de desenvolvimento web" />
+              <div class="projeto-overlay"><span>Ver detalhes</span></div>
+            </div>
+            <div class="projeto-info">
+              <div class="projeto-tags"><span class="ptag">Web</span><span class="ptag">Design</span></div>
+              <h3>Desenvolvimento web</h3>
+              <p>Sites e sistemas com estrutura profissional, visual refinado e foco em desempenho e conversão real.</p>
+            </div>
+          </article>
+
+          <article class="projeto-card reveal">
+            <div class="projeto-img-wrap image-reveal">
+              <img src="https://i.postimg.cc/pXhbztfs/Chat-GPT-Image-30-de-jun-de-2026-16-30-36.png" alt="Projeto de jogo no Roblox" />
+              <div class="projeto-overlay"><span>Ver detalhes</span></div>
+            </div>
+            <div class="projeto-info">
+              <div class="projeto-tags"><span class="ptag">Roblox</span><span class="ptag">Desenvolvimento de jogos</span></div>
+              <h3>Jogos e experiências</h3>
+              <p>Experiências interativas com sistemas completos, interfaces personalizadas e mecânicas envolventes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <div class="stat-num-wrap"><span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span></div>
+            <p>Projetos entregues</p>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-num-wrap"><span class="stat-num" data-target="100">0</span><span class="stat-plus">%</span></div>
+            <p>Satisfação dos clientes</p>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-num-wrap"><span class="stat-num" data-target="3">0</span><span class="stat-plus">+</span></div>
+            <p>Anos de experiência</p>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-num-wrap"><span class="stat-num" data-target="24">0</span><span class="stat-plus">h</span></div>
+            <p>Suporte disponível</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contato" id="contato">
+      <div class="container">
+        <div class="section-head reveal-group">
+          <span class="section-label reveal">Fale comigo</span>
+          <h2 class="section-title reveal">Solicitar um <span class="accent">orçamento</span></h2>
+          <p class="section-description reveal">Escolha o serviço que você precisa, informe seu nome e envie sua solicitação diretamente pelo WhatsApp.</p>
+        </div>
+
+        <div class="contato-grid">
+          <div class="contato-info reveal-group">
+            <p class="contato-sub reveal">A Ramos Dev trabalha com atendimento direto, clareza em todas as etapas e compromisso absoluto com os prazos combinados. Cada ideia recebida é avaliada com atenção para que você receba uma proposta objetiva, transparente e alinhada ao resultado que deseja alcançar.</p>
+            <div class="contato-items">
+              <div class="contato-item reveal">
+                <span class="contato-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6.4 6.4l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6A2 2 0 0 1 22 16.9Z"/></svg></span>
+                <div><strong>WhatsApp</strong><p>49 98903-9673</p></div>
+              </div>
+              <div class="contato-item reveal">
+                <span class="contato-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                <div><strong>Atendimento</strong><p>Segunda-feira a sábado</p></div>
+              </div>
+              <div class="contato-item reveal">
+                <span class="contato-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div><strong>Localização</strong><p>Brasil, com atendimento para todo o país</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="orcamento-box reveal">
+            <p class="orcamento-title">Qual serviço você precisa?</p>
+            <div class="servico-opcoes" id="servicoOpcoes">
+              <label class="servico-card">
+                <input type="radio" name="servico" value="criação de site profissional" />
+                <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <span class="servico-icon code-icon">&lt;/&gt;</span>
+                <span class="servico-name">Website</span>
+                <span class="servico-desc">Presença digital profissional para a sua marca.</span>
+              </label>
+
+              <label class="servico-card">
+                <input type="radio" name="servico" value="criação de loja online" />
+                <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <span class="servico-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9h10l1 10H6L7 9Z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/></svg></span>
+                <span class="servico-name">Loja online</span>
+                <span class="servico-desc">Estrutura digital para apresentar e vender produtos.</span>
+              </label>
+
+              <label class="servico-card">
+                <input type="radio" name="servico" value="desenvolvimento de jogo no Roblox" />
+                <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <span class="servico-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 13H5a3 3 0 0 1 0-6h14a3 3 0 0 1 0 6h-2"/><path d="M8 13l-1 4"/><path d="M16 13l1 4"/><path d="M9 17h6"/><path d="M8 10h.01"/><path d="M16 10h.01"/><path d="M18 9v2"/><path d="M17 10h2"/></svg></span>
+                <span class="servico-name">Roblox</span>
+                <span class="servico-desc">Sistemas, scripts e mecânicas para jogos.</span>
+              </label>
+
+              <label class="servico-card">
+                <input type="radio" name="servico" value="sistema web personalizado" />
+                <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <span class="servico-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></span>
+                <span class="servico-name">Sistema web</span>
+                <span class="servico-desc">Controle, gestão e automação sob medida.</span>
+              </label>
+
+              <label class="servico-card">
+                <input type="radio" name="servico" value="landing page de alta conversão" />
+                <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <span class="servico-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l12 8-5 1.5 3 6-2.5 1.2-3-6L6 18 5 3Z"/></svg></span>
+                <span class="servico-name">Landing page</span>
+                <span class="servico-desc">Página estratégica para campanhas e conversões.</span>
+              </label>
+
+              <label class="servico-card">
+                <input type="radio" name="servico" value="manutenção de site ou sistema" />
+                <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
+                <span class="servico-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5l4 4"/><path d="M13 7l4 4-8 8H5v-4l8-8Z"/><path d="M16 4l4 4"/></svg></span>
+                <span class="servico-name">Manutenção</span>
+                <span class="servico-desc">Correções, melhorias e evolução contínua.</span>
+              </label>
+            </div>
+
+            <div class="orcamento-nome-wrap">
+              <label for="nomeCliente">Seu nome</label>
+              <input type="text" id="nomeCliente" placeholder="Digite seu nome completo" autocomplete="name" />
+            </div>
+
+            <button class="btn-wpp-orcamento" id="btnWpp" type="button">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+              Enviar para WhatsApp
+            </button>
+            <p class="orcamento-hint">Selecione um serviço para continuar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left reveal">
+        <a href="#home" class="logo-area" aria-label="Ramos Dev">
+          <img src="https://i.postimg.cc/g0yg8gtR/Chat-GPT-Image-30-de-jun-de-2026-16-18-35.png" alt="Logo Ramos Dev" class="logo-img" />
+          <span class="logo-text">Ramos<span class="logo-accent">Dev</span></span>
+        </a>
+        <p class="footer-desc">Criando soluções digitais com qualidade, estratégia e dedicação absoluta a cada projeto.</p>
+      </div>
+      <div class="footer-links-col reveal">
+        <strong>Navegação</strong>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </div>
+      <div class="footer-links-col reveal">
+        <strong>Serviços</strong>
+        <a href="#servicos">Sites</a>
+        <a href="#servicos">Roblox</a>
+        <a href="#servicos">Lojas online</a>
+        <a href="#servicos">Sistemas web</a>
+      </div>
+    </div>
+
+    <div class="dominio-aviso reveal">
+      <div class="dominio-aviso-inner">
+        <div class="dominio-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.3 2.4 3.5 5.4 3.5 9s-1.2 6.6-3.5 9c-2.3-2.4-3.5-5.4-3.5-9S9.7 5.4 12 3Z"/></svg></div>
+        <div class="dominio-texto">
+          <strong>O domínio não está incluso no projeto — e eu te ensino a registrar o seu</strong>
+          <p>
+            Ao final do desenvolvimento, o seu site é entregue pronto e funcional. O domínio — que é o endereço personalizado do seu site na internet, como <strong>www.suaempresa.com.br</strong> — precisa ser adquirido separadamente, pois é um serviço de terceiros. O valor é acessível: a partir de R$&nbsp;40/ano no <a href="https://registro.br" target="_blank" rel="noopener">registro.br</a>, ou com hospedagem + domínio a partir de R$&nbsp;10/mês na <a href="https://hostinger.com.br" target="_blank" rel="noopener">Hostinger</a> e na <a href="https://kinghost.com.br" target="_blank" rel="noopener">KingHost</a>.
+            Depois de escolher, eu te oriento em cada passo do processo, configuro tudo para você e coloco o seu site no ar — do jeito que você quiser, no endereço que você escolher.
+            Um domínio próprio transmite profissionalismo, fortalece a credibilidade da sua marca e contribui diretamente para aumentar as vendas da sua loja, empresa ou negócio digital.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="selos-confianca reveal">
+      <div class="selos-inner">
+        <p class="selos-titulo">Plataforma verificada e confiável</p>
+        <div class="selos-grid">
+          <div class="selo-item">
+            <div class="selo-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6z"/></svg>
+            </div>
+            <div class="selo-texto">
+              <strong>Verificado pelo Google</strong>
+              <span>Empresa reconhecida e indexada pela plataforma Google</span>
+            </div>
+          </div>
+          <div class="selo-item">
+            <div class="selo-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/><path d="M6 15h4"/><path d="M14 15h4"/></svg>
+            </div>
+            <div class="selo-texto">
+              <strong>Pagamentos autorizados</strong>
+              <span>Operações financeiras autorizadas por plataformas digitais certificadas</span>
+            </div>
+          </div>
+          <div class="selo-item">
+            <div class="selo-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="selo-texto">
+              <strong>Site seguro</strong>
+              <span>Conexão protegida e dados dos clientes tratados com segurança</span>
+            </div>
+          </div>
+          <div class="selo-item">
+            <div class="selo-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+            </div>
+            <div class="selo-texto">
+              <strong>Empresa registrada</strong>
+              <span>Ramos Dev atua com responsabilidade jurídica e transparência total</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ramos Dev. Todos os direitos reservados. Proibida a cópia ou uso deste site para fins comerciais sem autorização expressa do proprietário.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
